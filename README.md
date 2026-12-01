@@ -4,7 +4,8 @@ This repository contains the implementation of:
 
 > **Prototype-Enhanced Hierarchical Graph Neural Network for Gastrointestinal Cancer Analysis in Whole Slide Images**
 >
-> Manuscript under review.
+> Accepted for publication in *Medical Image Analysis*.
+> [Read the paper](https://doi.org/10.1016/j.media.2026.104415)
 
 ProtoPath-HGNN operates on whole-slide graphs built from patch features,
 spatial relationships, cell types and random-walk positional encodings. The
@@ -113,6 +114,24 @@ For example, run:
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 bash train_script/train_class.sh TCGA_COAD_stage3 /path/to/graphs
+```
+
+## Citation
+
+If you use ProtoPath-HGNN in your research, please cite our paper.
+
+```bibtex
+@article{CHEN2027104415,
+  title   = {Prototype-enhanced hierarchical graph neural network for gastrointestinal cancer analysis in whole slide images},
+  author  = {Yuanbin Chen and Zhida Wu and Xinlin Zhang and Jianchao Wang
+             and Tao Wang and Hejun Zhang and Ruichen Liu and Lu Lan
+             and Tao Tan and Tong Tong and Gang Chen},
+  journal = {Medical Image Analysis},
+  volume  = {116},
+  pages   = {104415},
+  year    = {2027},
+  doi     = {10.1016/j.media.2026.104415}
+}
 ```
 
 ## Acknowledgments
